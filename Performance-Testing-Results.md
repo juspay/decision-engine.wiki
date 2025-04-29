@@ -37,11 +37,17 @@ The goal of this test was to benchmark the Decision Engine service and establish
 
 ## Observations
 
-- The service maintained near-target throughput with minimal deviation (~0.4%).
+The test successfully validated that Open-Router can maintain reliable performance when operating at its targeted capacity of one CPU core. By sustaining a constant load of 160 requests per second (RPS) for 10 minutes, a total of 960,000 requests were sent.
 
-- CPU usage remained stable at approximately 1 core throughout the test duration.
+The system demonstrated predictable and stable behavior, with actual throughput averaging 159.34 RPS, closely matching the target. This minimal variance highlights the system's efficiency with negligible overhead or performance degradation.
 
-- Latency metrics across high percentiles (TP90, TP95, TP99) remained within acceptable operational thresholds, ensuring responsiveness even under sustained load.
+Testing methodology ensured accuracy by:
+
+* Maintaining independent request generation regardless of response times
+* Using concurrent execution to support overlapping requests
+* Implementing fixed-interval scheduling to maintain consistent RPS
+
+Response time analysis showed that even under continuous load, the system maintained fast processing speeds.
 
 ## Conclusion
 
