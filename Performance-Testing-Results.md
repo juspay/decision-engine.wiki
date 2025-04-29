@@ -30,6 +30,11 @@ The goal of this test was to benchmark the Decision Engine service and establish
 
 > - TP99 (99th percentile): 0.785 seconds
 
+ 
+<img width="883" alt="image" src="https://github.com/user-attachments/assets/16a0d025-e49e-4654-b826-cd10766392a3" />
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/54e64b1a-d58e-4007-8d89-6cc1e610fab0" />
+
 ## Observations
 
 - The service maintained near-target throughput with minimal deviation (~0.4%).
